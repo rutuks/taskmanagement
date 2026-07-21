@@ -139,7 +139,7 @@ if(isset($_POST['add_new_employee'])){
               </thead>
               <tbody>
 
- //Visit website : www.mayurik.com
+
               <?php 
                 $sql = "SELECT * FROM tbl_admin WHERE user_role = 2 ORDER BY user_id DESC";
                 $info = $obj_admin->manage_all_info($sql);
